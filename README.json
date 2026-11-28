@@ -289,7 +289,7 @@
                 "open_issues": 9,
                 "owner": "bird-bench",
                 "repo": "BIRD-Interact",
-                "stars": 1024,
+                "stars": 1025,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -1570,10 +1570,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-27T15:38:03Z",
-            "open_issues": 544,
+            "open_issues": 550,
             "owner": "eosphoros-ai",
             "repo": "DB-GPT",
-            "stars": 20339,
+            "stars": 20340,
             "topics": [
               "agents",
               "bgi",
@@ -1603,11 +1603,11 @@
             "id": 347277349,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T20:55:04Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-28T00:20:20Z",
+            "open_issues": 6,
             "owner": "tobymao",
             "repo": "sqlglot",
-            "stars": 9821,
+            "stars": 9825,
             "topics": [
               "bigquery",
               "clickhouse",
@@ -1646,10 +1646,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-10-21T05:16:57Z",
-            "open_issues": 25,
+            "open_issues": 26,
             "owner": "sqlchat",
             "repo": "sqlchat",
-            "stars": 5854,
+            "stars": 5853,
             "topics": [
               "chatgpt",
               "clickhouse",
@@ -1691,7 +1691,7 @@
             "open_issues": 13,
             "owner": "eosphoros-ai",
             "repo": "Awesome-Text2SQL",
-            "stars": 3786,
+            "stars": 3785,
             "topics": [
               "ai",
               "awesome",
@@ -1730,7 +1730,7 @@
             "open_issues": 73,
             "owner": "eosphoros-ai",
             "repo": "DB-GPT-Hub",
-            "stars": 2015,
+            "stars": 2014,
             "topics": [
               "database",
               "datasets",
@@ -1821,7 +1821,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:34:58.543Z",
+    "last_updated": "2026-11-28T20:30:19.929Z",
     "original_repository_info": {
       "archived": false,
       "description": "[TKDE2025] Next-Generation Database Interfaces: A Survey of LLM-based Text-to-SQL | A curated list of resources (surveys, papers, benchmarks, and opensource projects) on large language model-based text-to-SQL.",
