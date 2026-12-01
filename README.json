@@ -185,7 +185,7 @@
                 "open_issues": 140,
                 "owner": "xlang-ai",
                 "repo": "Spider2",
-                "stars": 894,
+                "stars": 895,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -233,27 +233,6 @@
             },
             {
               "node_type": "item",
-              "title": "BIRD-CRITIC | SWE-SQL: Illuminating LLM Pathways to Solve User SQL Issues in Real-World Applications [Paper",
-              "description": "] [Code] [Dataset] Knowledge-augmented, Long-context; #Example: 600; #DB: 95",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[NeurIPS 2025 Main] SWE-SQL: Illuminating LLM Pathways to Solve User SQL Issues in Real-World Applications",
-                "homepage": "https://bird-critic.github.io/",
-                "id": 923493939,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-03-23T23:05:33Z",
-                "open_issues": 3,
-                "owner": "bird-bench",
-                "repo": "BIRD-CRITIC-1",
-                "stars": 1107,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T22:35:07.551Z"
-            },
-            {
-              "node_type": "item",
               "title": "Spider | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task [Paper",
               "description": "] [Code] [Dataset] Cross-domain; #Example: 10,181; #DB: 200",
               "children": [],
@@ -269,6 +248,27 @@
                 "owner": "taoyds",
                 "repo": "spider",
                 "stars": 1107,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T22:35:07.551Z"
+            },
+            {
+              "node_type": "item",
+              "title": "BIRD-CRITIC | SWE-SQL: Illuminating LLM Pathways to Solve User SQL Issues in Real-World Applications [Paper",
+              "description": "] [Code] [Dataset] Knowledge-augmented, Long-context; #Example: 600; #DB: 95",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[NeurIPS 2025 Main] SWE-SQL: Illuminating LLM Pathways to Solve User SQL Issues in Real-World Applications",
+                "homepage": "https://bird-critic.github.io/",
+                "id": 923493939,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-30T07:19:12Z",
+                "open_issues": 3,
+                "owner": "bird-bench",
+                "repo": "BIRD-CRITIC-1",
+                "stars": 1105,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -310,7 +310,7 @@
                 "open_issues": 140,
                 "owner": "xlang-ai",
                 "repo": "Spider2",
-                "stars": 894,
+                "stars": 895,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -623,7 +623,7 @@
                 "open_issues": 140,
                 "owner": "xlang-ai",
                 "repo": "Spider2",
-                "stars": 894,
+                "stars": 895,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -1229,7 +1229,7 @@
                 "open_issues": 23,
                 "owner": "XGenerationLab",
                 "repo": "XiYan-SQL",
-                "stars": 1017,
+                "stars": 1016,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -1569,11 +1569,11 @@
             "id": 627480054,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T10:52:10Z",
-            "open_issues": 546,
+            "last_commit": "2026-11-30T09:45:25Z",
+            "open_issues": 550,
             "owner": "eosphoros-ai",
             "repo": "DB-GPT",
-            "stars": 20343,
+            "stars": 20349,
             "topics": [
               "agents",
               "bgi",
@@ -1603,11 +1603,11 @@
             "id": 347277349,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T00:20:20Z",
-            "open_issues": 7,
+            "last_commit": "2026-11-30T23:48:05Z",
+            "open_issues": 23,
             "owner": "tobymao",
             "repo": "sqlglot",
-            "stars": 9827,
+            "stars": 9829,
             "topics": [
               "bigquery",
               "clickhouse",
@@ -1649,7 +1649,7 @@
             "open_issues": 26,
             "owner": "sqlchat",
             "repo": "sqlchat",
-            "stars": 5853,
+            "stars": 5852,
             "topics": [
               "chatgpt",
               "clickhouse",
@@ -1821,7 +1821,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T20:50:13.154Z",
+    "last_updated": "2026-12-01T03:03:58.717Z",
     "original_repository_info": {
       "archived": false,
       "description": "[TKDE2025] Next-Generation Database Interfaces: A Survey of LLM-based Text-to-SQL | A curated list of resources (surveys, papers, benchmarks, and opensource projects) on large language model-based text-to-SQL.",
