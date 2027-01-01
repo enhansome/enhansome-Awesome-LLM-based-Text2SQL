@@ -21,7 +21,7 @@
                 "open_issues": 11,
                 "owner": "BeachWang",
                 "repo": "DAIL-SQL",
-                "stars": 642,
+                "stars": 641,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -42,7 +42,7 @@
                 "open_issues": 22,
                 "owner": "MohammadrezaPourreza",
                 "repo": "Few-shot-NL2SQL-with-prompting",
-                "stars": 423,
+                "stars": 424,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -63,7 +63,7 @@
                 "open_issues": 4,
                 "owner": "bigbigwatermalon",
                 "repo": "C3SQL",
-                "stars": 167,
+                "stars": 166,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -84,7 +84,7 @@
                 "open_issues": 14,
                 "owner": "RUCKBReasoning",
                 "repo": "RESDSQL",
-                "stars": 282,
+                "stars": 281,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -102,7 +102,7 @@
               "description": "37.11 37.84 [Paper] [Code] 2025-05-22",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "A Text-to-SQL Agent with Self-Refinement, Format Restriction, and Column Exploration",
                 "homepage": "https://hao-ai-lab.github.io/blogs/reforce/",
                 "id": 955062007,
@@ -182,10 +182,10 @@
                 "language": "HTML",
                 "license": "MIT",
                 "last_commit": "2026-08-12T13:01:36Z",
-                "open_issues": 141,
+                "open_issues": 148,
                 "owner": "xlang-ai",
                 "repo": "Spider2",
-                "stars": 895,
+                "stars": 903,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -219,7 +219,7 @@
                 "open_issues": 29,
                 "owner": "salesforce",
                 "repo": "WikiSQL",
-                "stars": 1799,
+                "stars": 1797,
                 "topics": [
                   "database",
                   "dataset",
@@ -228,6 +228,27 @@
                   "natural-language-interface",
                   "natural-language-processing"
                 ]
+              },
+              "first_seen": "2026-08-28T22:35:07.551Z"
+            },
+            {
+              "node_type": "item",
+              "title": "BIRD-CRITIC | SWE-SQL: Illuminating LLM Pathways to Solve User SQL Issues in Real-World Applications [Paper",
+              "description": "] [Code] [Dataset] Knowledge-augmented, Long-context; #Example: 600; #DB: 95",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[NeurIPS 2025 Main] SWE-SQL: Illuminating LLM Pathways to Solve User SQL Issues in Real-World Applications",
+                "homepage": "https://bird-critic.github.io/",
+                "id": 923493939,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-30T07:19:12Z",
+                "open_issues": 3,
+                "owner": "bird-bench",
+                "repo": "BIRD-CRITIC-1",
+                "stars": 1108,
+                "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
             },
@@ -254,27 +275,6 @@
             },
             {
               "node_type": "item",
-              "title": "BIRD-CRITIC | SWE-SQL: Illuminating LLM Pathways to Solve User SQL Issues in Real-World Applications [Paper",
-              "description": "] [Code] [Dataset] Knowledge-augmented, Long-context; #Example: 600; #DB: 95",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[NeurIPS 2025 Main] SWE-SQL: Illuminating LLM Pathways to Solve User SQL Issues in Real-World Applications",
-                "homepage": "https://bird-critic.github.io/",
-                "id": 923493939,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-11-30T07:19:12Z",
-                "open_issues": 3,
-                "owner": "bird-bench",
-                "repo": "BIRD-CRITIC-1",
-                "stars": 1105,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T22:35:07.551Z"
-            },
-            {
-              "node_type": "item",
               "title": "BIRD-INTERACT | BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation for Large Language Models via Lens of Dynamic Interactions [Paper",
               "description": "] [Code] [Dataset]Long-context, Interaction; #Example: 600; #DB: 95",
               "children": [],
@@ -285,11 +285,11 @@
                 "id": 987806748,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-03-29T07:54:22Z",
-                "open_issues": 10,
+                "last_commit": "2026-12-06T16:07:54Z",
+                "open_issues": 18,
                 "owner": "bird-bench",
                 "repo": "BIRD-Interact",
-                "stars": 1025,
+                "stars": 1035,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -307,10 +307,10 @@
                 "language": "HTML",
                 "license": "MIT",
                 "last_commit": "2026-08-12T13:01:36Z",
-                "open_issues": 141,
+                "open_issues": 148,
                 "owner": "xlang-ai",
                 "repo": "Spider2",
-                "stars": 895,
+                "stars": 903,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -431,7 +431,7 @@
                 "open_issues": 19,
                 "owner": "microsoft",
                 "repo": "ContextualSP",
-                "stars": 387,
+                "stars": 386,
                 "topics": [
                   "compositional-generalization",
                   "conversational-semantic-parsing",
@@ -501,7 +501,7 @@
                 "open_issues": 0,
                 "owner": "VinAIResearch",
                 "repo": "ViText2SQL",
-                "stars": 39,
+                "stars": 40,
                 "topics": [
                   "semantic-parsing",
                   "text-to-sql",
@@ -620,10 +620,10 @@
                 "language": "HTML",
                 "license": "MIT",
                 "last_commit": "2026-08-12T13:01:36Z",
-                "open_issues": 141,
+                "open_issues": 148,
                 "owner": "xlang-ai",
                 "repo": "Spider2",
-                "stars": 895,
+                "stars": 903,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -644,7 +644,7 @@
                 "open_issues": 11,
                 "owner": "BeachWang",
                 "repo": "DAIL-SQL",
-                "stars": 642,
+                "stars": 641,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -665,7 +665,7 @@
                 "open_issues": 28,
                 "owner": "antgroup",
                 "repo": "Agentar-Scale-SQL",
-                "stars": 481,
+                "stars": 486,
                 "topics": [
                   "agentic-ai",
                   "ai4db",
@@ -694,7 +694,7 @@
                 "open_issues": 22,
                 "owner": "MohammadrezaPourreza",
                 "repo": "Few-shot-NL2SQL-with-prompting",
-                "stars": 423,
+                "stars": 424,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -715,7 +715,7 @@
                 "open_issues": 0,
                 "owner": "RUCAIBox",
                 "repo": "StructGPT",
-                "stars": 414,
+                "stars": 413,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -736,7 +736,7 @@
                 "open_issues": 5,
                 "owner": "wbbeyourself",
                 "repo": "MAC-SQL",
-                "stars": 353,
+                "stars": 355,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -757,7 +757,7 @@
                 "open_issues": 14,
                 "owner": "ShayanTalaei",
                 "repo": "CHESS",
-                "stars": 289,
+                "stars": 290,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -778,7 +778,7 @@
                 "open_issues": 4,
                 "owner": "bigbigwatermalon",
                 "repo": "C3SQL",
-                "stars": 167,
+                "stars": 166,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -813,7 +813,7 @@
               "description": "Snowflake-Labs/ReFoRCE",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "A Text-to-SQL Agent with Self-Refinement, Format Restriction, and Column Exploration",
                 "homepage": "https://hao-ai-lab.github.io/blogs/reforce/",
                 "id": 955062007,
@@ -1023,7 +1023,7 @@
                 "open_issues": 0,
                 "owner": "OSU-NLP-Group",
                 "repo": "Middleware",
-                "stars": 38,
+                "stars": 39,
                 "topics": [
                   "agents",
                   "llm",
@@ -1250,7 +1250,7 @@
                 "open_issues": 11,
                 "owner": "BeachWang",
                 "repo": "DAIL-SQL",
-                "stars": 642,
+                "stars": 641,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -1271,7 +1271,7 @@
                 "open_issues": 4,
                 "owner": "RUCKBReasoning",
                 "repo": "OmniSQL",
-                "stars": 456,
+                "stars": 457,
                 "topics": [
                   "datasets",
                   "language-model",
@@ -1321,7 +1321,7 @@
                 "open_issues": 5,
                 "owner": "wbbeyourself",
                 "repo": "MAC-SQL",
-                "stars": 353,
+                "stars": 355,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:35:07.551Z"
@@ -1569,11 +1569,11 @@
             "id": 627480054,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T09:45:25Z",
-            "open_issues": 557,
+            "last_commit": "2026-12-31T15:34:08Z",
+            "open_issues": 613,
             "owner": "eosphoros-ai",
             "repo": "DB-GPT",
-            "stars": 20355,
+            "stars": 20470,
             "topics": [
               "agents",
               "bgi",
@@ -1603,11 +1603,11 @@
             "id": 347277349,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T09:14:05Z",
-            "open_issues": 16,
+            "last_commit": "2026-12-31T09:36:58Z",
+            "open_issues": 46,
             "owner": "tobymao",
             "repo": "sqlglot",
-            "stars": 9836,
+            "stars": 9925,
             "topics": [
               "bigquery",
               "clickhouse",
@@ -1645,11 +1645,11 @@
             "id": 614656648,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-10-21T05:16:57Z",
-            "open_issues": 26,
+            "last_commit": "2026-12-25T02:36:16Z",
+            "open_issues": 30,
             "owner": "sqlchat",
             "repo": "sqlchat",
-            "stars": 5852,
+            "stars": 5854,
             "topics": [
               "chatgpt",
               "clickhouse",
@@ -1688,10 +1688,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-01-26T01:46:37Z",
-            "open_issues": 13,
+            "open_issues": 18,
             "owner": "eosphoros-ai",
             "repo": "Awesome-Text2SQL",
-            "stars": 3785,
+            "stars": 3787,
             "topics": [
               "ai",
               "awesome",
@@ -1730,7 +1730,7 @@
             "open_issues": 73,
             "owner": "eosphoros-ai",
             "repo": "DB-GPT-Hub",
-            "stars": 2015,
+            "stars": 2017,
             "topics": [
               "database",
               "datasets",
@@ -1786,7 +1786,7 @@
             "id": 1279645599,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T08:29:15Z",
+            "last_commit": "2026-12-31T01:13:33Z",
             "open_issues": 1,
             "owner": "raintree-technology",
             "repo": "policystrata",
@@ -1821,7 +1821,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T11:14:26.165Z",
+    "last_updated": "2027-01-01T20:22:35.159Z",
     "original_repository_info": {
       "archived": false,
       "description": "[TKDE2025] Next-Generation Database Interfaces: A Survey of LLM-based Text-to-SQL | A curated list of resources (surveys, papers, benchmarks, and opensource projects) on large language model-based text-to-SQL.",
@@ -1833,7 +1833,7 @@
       "open_issues": 2,
       "owner": "DEEP-PolyU",
       "repo": "Awesome-LLM-based-Text2SQL",
-      "stars": 1382,
+      "stars": 1385,
       "topics": [
         "awesome",
         "awesome-text-to-sql",
